@@ -20,7 +20,8 @@ Features
 
 We tried it on Mindustry and it works!
 
-download now [viperg.vercel.app]
+download now [ViperG.Vercel.App](https://ViperG.Vercel.App)
+
 
 Forgot your password? There is no reset yet, so keep it safe.
 
